@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Battle_Simulator_Prototype
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Welcome to my Battle Simulator Prototype!");
+
+            Pokemon charmander = new Charmander("Charmander");
+            Pokemon_Select select = new Pokemon_Select();
+            Pokemon[] pokemons = { charmander };
+            // lets player 1 and 2 choose there Pokemon (only 1 per team currently)
+            Pokemon player1 = select.SelectPokemon(pokemons, "Player 1");
+            Pokemon player2 = select.SelectPokemon(pokemons, "Player 2");
+
+            Battle Battle1 = new Battle(player1, player2);
+            Battle1.Start();
+        }
+    }
+}

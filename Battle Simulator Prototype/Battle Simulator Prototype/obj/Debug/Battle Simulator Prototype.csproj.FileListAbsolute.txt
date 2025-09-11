@@ -1,0 +1,8 @@
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.exe.config
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.exe
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.pdb
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.csproj.AssemblyReference.cache
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.csproj.CoreCompileInputs.cache
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.exe
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.pdb
+C:\Users\reedy\source\repos\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.exe.config
