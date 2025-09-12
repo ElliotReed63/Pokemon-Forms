@@ -13,8 +13,10 @@ namespace Battle_Simulator_Prototype
             Console.WriteLine("Welcome to my Battle Simulator Prototype!");
 
             Pokemon charmander = new Charmander("Charmander");
+            Pokemon squirtle = new Squirtle("Squirtle");
+            Pokemon bulbasaur = new Bulbasaur("Bulbasaur");
             Pokemon_Select select = new Pokemon_Select();
-            Pokemon[] pokemons = { charmander };
+            Pokemon[] pokemons = { charmander , squirtle , bulbasaur };
             // lets player 1 and 2 choose there Pokemon (only 1 per team currently)
             Pokemon player1 = select.SelectPokemon(pokemons, "Player 1");
             Pokemon player2 = select.SelectPokemon(pokemons, "Player 2");

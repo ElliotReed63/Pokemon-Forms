@@ -9,7 +9,7 @@ namespace Battle_Simulator_Prototype
 {
     class Charmander : Pokemon
     {
-        public Charmander(string Charmander) : base("Charmander", 60, "water")
+        public Charmander(string Charmander) : base("Charmander", 60, "fire")
         {
         }
         public override void Attack(Pokemon Opponent)
