@@ -9,34 +9,75 @@ namespace Battle_Simulator_Prototype
 {
     class Charmander : Pokemon
     {
-        public Charmander(string Charmander) : base("Charmander", 60, "fire")
+        public Charmander(string Charmander) : base("Charmander", 100, "fire")
         {
         }
         public override void Attack(Pokemon Opponent)
         {
+            Random random = new Random();
             double damage = 0;
             string attackMessage = "";
             Console.WriteLine("1) Ember 2)Fire Fang 3)Flamethrower 4)Fire Spin");
             int choice = Convert.ToInt32(Console.ReadLine());
             if (choice == 1)
             {
-                damage = 30;
-                attackMessage = "Charmander uses Ember!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 24)
+                {
+                    damage = 5;
+                    attackMessage = "Charmander uses Ember!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Charmander Missed!";
+                }
             }
             else if (choice == 2)
             {
-                damage = 40;
-                attackMessage = "Charmander uses Fire Fang!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 34)
+                {
+                    damage = 10;
+                    attackMessage = "Charmander uses Fire Fang!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Charmander Missed!";
+                }
             }
             else if (choice == 3)
             {
-                damage = 50;
-                attackMessage = "Charmander uses Flamethrower";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 44)
+                {
+                    damage = 20;
+                    attackMessage = "Charmander uses Flamethrower";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Charmander Missed!";
+                }
             }
             else if (choice == 4)
             {
-                damage = 60;
-                attackMessage = "Charmander uses Fire Spin!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 54)
+                {
+                    damage = 25;
+                    attackMessage = "Charmander uses Fire Spin!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Charmander Missed!";
+                }
             }
             double effective = 1;
             Console.WriteLine($"{attackMessage}  {Opponent.getName()}");

@@ -8,34 +8,75 @@ namespace Battle_Simulator_Prototype
 {
     class Squirtle : Pokemon
     {
-        public Squirtle(string squirtle) : base("Squirtle", 60, "water")
+        public Squirtle(string squirtle) : base("Squirtle", 100, "water")
         {
         }
         public override void Attack(Pokemon Opponent)
         {
+            Random random = new Random();
             double damage = 0;
             string attackMessage = "";
-            Console.WriteLine("1) Ember 2)Fire Fang 3)Flamethrower 4)Fire Spin");
+            Console.WriteLine("1) Water Gun 2)Water Pulse 3)Aqua Tail 4)Hydro Pump");
             int choice = Convert.ToInt32(Console.ReadLine());
             if (choice == 1)
             {
-                damage = 30;
-                attackMessage = "Squirtle uses Ember!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance>24)
+                {
+                    damage = 5;
+                    attackMessage = "Squirtle uses Water Gun!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Squirtle Missed!";
+                }
             }
             else if (choice == 2)
             {
-                damage = 40;
-                attackMessage = "Squirtle uses Fire Fang!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 34)
+                {
+                    damage = 10;
+                    attackMessage = "Squirtle uses Water Pulse!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Squirtle Missed!";
+                }
             }
             else if (choice == 3)
             {
-                damage = 50;
-                attackMessage = "Squirtle uses Flamethrower";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 44)
+                {
+                    damage = 20;
+                    attackMessage = "Squirtle uses Aqua Tail";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Squirtle Missed!";
+                }
             }
             else if (choice == 4)
             {
-                damage = 60;
-                attackMessage = "Squirtle uses Fire Spin!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 54)
+                {
+                    damage = 25;
+                    attackMessage = "Squirtle uses Hydro Pump!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Squirtle Missed!";
+                }
             }
             double effective = 1;
             Console.WriteLine($"{attackMessage}  {Opponent.getName()}");
