@@ -14,3 +14,11 @@ C:\Users\ree9230e\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulat
 C:\Users\ree9230e\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.csproj.CoreCompileInputs.cache
 C:\Users\ree9230e\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.exe
 C:\Users\ree9230e\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.pdb
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.exe.config
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.exe
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\bin\Debug\Battle Simulator Prototype.pdb
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.csproj.AssemblyReference.cache
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.exe.config
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.csproj.CoreCompileInputs.cache
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.exe
+C:\Users\reedy\Downloads\Pokemon-Forms-main\Pokemon-Forms-main\Battle Simulator Prototype\Battle Simulator Prototype\obj\Debug\Battle Simulator Prototype.pdb

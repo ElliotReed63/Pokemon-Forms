@@ -8,48 +8,89 @@ namespace Battle_Simulator_Prototype
 {
     class Bulbasaur : Pokemon
     {
-        public Bulbasaur(string bulbasaur) : base("Bulbasaur", 60, "water")
+        public Bulbasaur(string bulbasaur) : base("Bulbasaur", 100, "water")
         {
         }
         public override void Attack(Pokemon Opponent)
         {
+            Random random = new Random();
             double damage = 0;
             string attackMessage = "";
-            Console.WriteLine("1) Ember 2)Fire Fang 3)Flamethrower 4)Fire Spin");
+            Console.WriteLine("1) Vine Whip 2)Razor Leef 3)Seed Bomb 4)Solar Beam");
             int choice = Convert.ToInt32(Console.ReadLine());
             if (choice == 1)
             {
-                damage = 30;
-                attackMessage = "Bulbasaur uses Ember!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 24)
+                {
+                    damage = 5;
+                    attackMessage = "Bulbasaur uses Vine Whip!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Bulbasaur Missed!";
+                }
             }
             else if (choice == 2)
             {
-                damage = 40;
-                attackMessage = "Bulbasaur uses Fire Fang!";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 34)
+                {
+                    damage = 10;
+                    attackMessage = "Bulbasaur uses Razor Leef!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Bulbasaur Missed!";
+                }
             }
             else if (choice == 3)
             {
-                damage = 50;
-                attackMessage = "Bulbasaur uses Flamethrower";
+
+                int Chance = random.Next(1, 100);
+                if (Chance > 44)
+                {
+                    damage = 20;
+                    attackMessage = "Bulbasaur uses Seed Bomb";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Bulbasaur Missed!";
+                }
             }
             else if (choice == 4)
             {
-                damage = 60;
-                attackMessage = "Bulbasaur uses Fire Spin!";
-            }
-            double effective = 1;
-            Console.WriteLine($"{attackMessage}  {Opponent.getName()}");
-            string type = Opponent.getType();
-            if (type == "water")
-                effective = 2;
-            else if (type == "fire")
-            {
-                effective = 0.5;
-            }
-            double TotalDamage = damage * effective;
-            Opponent.setHealth(Opponent.getHealth() - TotalDamage);
-            Console.WriteLine($"{Opponent.getName()} now has {Opponent.getHealth()} health");
 
+                int Chance = random.Next(1, 100);
+                if (Chance > 54)
+                {
+                    damage = 25;
+                    attackMessage = "Bulbasaur uses Solar Beam!";
+                }
+                else
+                {
+                    damage = 0;
+                    attackMessage = "Bulbasaur Missed!";
+                }
+                double effective = 1;
+                Console.WriteLine($"{attackMessage}  {Opponent.getName()}");
+                string type = Opponent.getType();
+                if (type == "water")
+                    effective = 2;
+                else if (type == "fire")
+                {
+                    effective = 0.5;
+                }
+                double TotalDamage = damage * effective;
+                Opponent.setHealth(Opponent.getHealth() - TotalDamage);
+                Console.WriteLine($"{Opponent.getName()} now has {Opponent.getHealth()} health");
+
+            }
         }
     }
 }
